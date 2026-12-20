@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>VoiceTriage — Fast Learning Component Guide</title>
+<style>
+  @page {
+    size: A4;
+    margin: 15mm 15mm 15mm 15mm;
+  }
+  @media print {
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page-break { page-break-before: always; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1a202c;
+    background: #ffffff;
+    line-height: 1.5;
+    font-size: 13px;
+  }
+  .header {
+    border-bottom: 2px solid #1B4D3E;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .brand {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1B4D3E;
+    letter-spacing: -0.5px;
+  }
+  .brand span {
+    font-size: 12px;
+    background: #E8F5E9;
+    color: #1B4D3E;
+    padding: 3px 8px;
+    border-radius: 12px;
+    margin-left: 8px;
+    font-weight: 600;
+    vertical-align: middle;
+  }
+  .subtitle {
+    font-size: 13px;
+    color: #4a5568;
+    margin-top: 4px;
+  }
+  .doc-tag {
+    font-size: 11px;
+    color: #718096;
+    text-align: right;
+  }
+  h2 {
+    font-size: 16px;
+    color: #1B4D3E;
+    border-left: 4px solid #1B4D3E;
+    padding-left: 8px;
+    margin: 20px 0 10px 0;
+  }
+  h3 {
+    font-size: 13px;
+    color: #2d3748;
+    margin: 12px 0 6px 0;
+    font-weight: 700;
+  }
+  p, ul {
+    margin-bottom: 10px;
+    color: #2d3748;
+  }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 10px 12px;
+  }
+  .card-title {
+    font-weight: 700;
+    font-size: 12px;
+    color: #1B4D3E;
+    margin-bottom: 4px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .badge-red { background: #fee2e2; color: #b91c1c; border: 1px solid #f87171; }
+  .badge-yellow { background: #fef3c7; color: #b45309; border: 1px solid #fcd34d; }
+  .badge-green { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+    font-size: 12px;
+  }
+  th, td {
+    border: 1px solid #e2e8f0;
+    padding: 6px 8px;
+    text-align: left;
+  }
+  th {
+    background: #f1f5f9;
+    color: #1B4D3E;
+    font-weight: 700;
+  }
+  code {
+    font-family: Consolas, Monaco, "Courier New", monospace;
+    background: #edf2f7;
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-size: 11px;
+    color: #805ad5;
+  }
+  pre {
+    background: #1a202c;
+    color: #e2e8f0;
+    padding: 10px;
+    border-radius: 6px;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 11px;
+    line-height: 1.4;
+    overflow-x: auto;
+    margin-bottom: 12px;
+  }
+  .callout {
+    background: #ebf8ff;
+    border-left: 4px solid #3182ce;
+    padding: 8px 12px;
+    border-radius: 0 4px 4px 0;
+    margin-bottom: 12px;
+    font-size: 12px;
+  }
+  .callout-title { font-weight: 700; color: #2b6cb0; margin-bottom: 2px; }
+  .diagram-box {
+    background: #f7fafc;
+    border: 1px dashed #cbd5e0;
+    padding: 8px;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 11px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <div class="brand">VoiceTriage <span>eSanjeevani AI</span></div>
+    <div class="subtitle">Quick Component Architecture & Rapid Learning Handbook</div>
+  </div>
+  <div class="doc-tag">
+    National Telemedicine Service (MoHFW)<br/>
+    Production Reference Guide
+  </div>
+</div>
+
+<h2>1. The Big Picture (What VoiceTriage Is & Why It Exists)</h2>
+<p>
+  <strong>VoiceTriage</strong> is an intelligent pre-call clinical routing assistant for <strong>eSanjeevani</strong> (India's national telemedicine platform). When patients in rural areas call or access telemedicine, doctors are overwhelmed. VoiceTriage acts as an automated triage nurse:
+</p>
+<ul>
+  <li><strong>Listens & Transcribes:</strong> Accepts spoken patient descriptions in Indian languages (Hindi, Tamil, Marathi, Bengali, Telugu, English).</li>
+  <li><strong>Extracts Clinical Facts:</strong> Identifies symptoms, duration, severity, and existing illnesses.</li>
+  <li><strong>Cross-Checks Safety Rules:</strong> Matches symptoms against vetted hospital red flags and clinical guidelines.</li>
+  <li><strong>Assigns Urgency & Appointments:</strong> Categorizes into 🔴 <strong>RED</strong> (30 min), 🟡 <strong>YELLOW</strong> (60 min), or 🟢 <strong>GREEN</strong> (60 min), routes to the matching specialist, and books a non-colliding appointment slot.</li>
+</ul>
+
+<div class="grid-2">
+  <div class="card">
+    <div class="card-title">🔴 EMERGENCY (RED)</div>
+    <p>Life-threatening signs (severe chest pain, stroke FAST symptoms, low SpO2).</p>
+    <p><strong>Action:</strong> Specialist doctor booked within <strong>30 minutes</strong> + prompt to call 108/112.</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🟡 URGENT / 🟢 ROUTINE</div>
+    <p>Potentially serious or mild cases (persistent fever, runny nose, body ache).</p>
+    <p><strong>Action:</strong> Scheduled teleconsultation window within <strong>60 minutes</strong>.</p>
+  </div>
+</div>
+
+<h2>2. The 5-Stage AI Brain (How Voice Becomes a Decision)</h2>
+<div class="diagram-box">
+[Patient Audio/Text] 
+    │
+    ▼ (Stage 1: Speech Processing)
+Noise Reduction (0.5s spectral subtraction) ➔ Silero VAD (remove silence) ➔ Faster-Whisper (16kHz STT)
+    │
+    ▼ (Stage 2: NLP & Symptom Extraction)
+Ollama (Llama 3.2 3B) OR Deterministic Keyword Fallback (0 MB RAM cloud mode)
+    │
+    ▼ (Stage 3: Medical Knowledge Layer / RAG)
+Retrieval over symptom_specialty_mapping.json & red_flag_symptoms.json & triage_guidelines.json
+    │
+    ▼ (Stage 4: Decision Engine)
+Deterministic urgency evaluation (Red Flag overrides all) + Confidence Scoring (30% to 99%)
+    │
+    ▼ (Stage 5: Output & Appointment Booking)
+Doctor selection (specialty + language) ➔ Non-colliding slot allocation ➔ PostgreSQL / Supabase write
+</div>
+
+<table style="margin-top: 8px;">
+  <thead>
+    <tr>
+      <th>Stage</th>
+      <th>Key Python File</th>
+      <th>Primary Function</th>
+      <th>Fallback Mechanism</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1. STT</strong></td>
+      <td><code>pipeline/stage1_stt.py</code></td>
+      <td><code>process_audio()</code></td>
+      <td>Browser Web Speech API transcript used if server audio decode fails</td>
+    </tr>
+    <tr>
+      <td><strong>2. NLP</strong></td>
+      <td><code>pipeline/stage2_extraction.py</code></td>
+      <td><code>extract_with_ollama()</code></td>
+      <td><code>_keyword_fallback()</code> regex vocabulary matcher</td>
+    </tr>
+    <tr>
+      <td><strong>3. RAG</strong></td>
+      <td><code>pipeline/stage3_rag.py</code></td>
+      <td><code>retrieve_knowledge()</code></td>
+      <td>Returns default GeneralMedicine specialty</td>
+    </tr>
+    <tr>
+      <td><strong>4. Decision</strong></td>
+      <td><code>pipeline/stage4_decision.py</code></td>
+      <td><code>decide()</code></td>
+      <td>Default ROUTINE General Medicine if no symptoms recognized</td>
+    </tr>
+    <tr>
+      <td><strong>5. Storage</strong></td>
+      <td><code>storage.py</code></td>
+      <td><code>save_result()</code></td>
+      <td>Local JSON files in <code>output/</code> if Supabase is offline</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="page-break"></div>
+
+<h2>3. Ollama & The Large Language Model (LLM) Deep-Dive</h2>
+<div class="callout">
+  <div class="callout-title">What is Ollama?</div>
+  Ollama is an open-source engine that runs AI language models directly on your PC like an app. You don't need cloud APIs or subscription fees. It serves a local REST endpoint on <code>http://localhost:11434</code>.
+</div>
+
+<h3>Why Llama 3.2 (3B)?</h3>
+<p>
+  Meta's Llama 3.2 3B has 3 billion parameters. It is compact enough to run smoothly on standard laptops with 8–16 GB RAM while possessing excellent multilingual understanding for Hindi and Indian English.
+</p>
+
+<h3>How the Code Talks to Ollama:</h3>
+<pre><code># From pipeline/stage2_extraction.py:
+payload = {
+    "model": "llama3.2:3b",
+    "system": "You extract only information explicitly stated by a patient. Return JSON only.",
+    "prompt": "Extract symptoms, duration, severity, age from: " + transcript,
+    "stream": False,
+    "format": "json"  # Forces valid JSON response
+}
+req = urllib.request.Request("http://localhost:11434/api/generate", data=json.dumps(payload).encode("utf-8"))
+with urllib.request.urlopen(req, timeout=60) as resp:
+    result = json.loads(resp.read().decode("utf-8"))</code></pre>
+
+<h3>Cloud vs. Local: The 3 LLM Modes</h3>
+<ul>
+  <li><code>LLM_MODE=fallback</code> (Production Default): Zero extra RAM, 0ms latency, zero GPU cost. Runs rule-based symptom extraction. Perfect for cheap $5/mo cloud servers (Railway/Render).</li>
+  <li><code>LLM_MODE=api</code>: Sends prompt to external hosted LLMs (Groq, Gemini, OpenAI) via API key. Fast and lightweight.</li>
+  <li><code>LLM_MODE=ollama</code>: Local mode for your laptop when Ollama daemon is running.</li>
+</ul>
+
+<h2>4. Database Architecture (PostgreSQL & Supabase)</h2>
+<p>
+  The database uses PostgreSQL (hosted on Supabase). It stores structured clinical records, doctor rosters, and appointment bookings.
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Table</th>
+      <th>Key Columns</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>triage_cases</code></td>
+      <td><code>id (UUID), case_ref, urgency, specialty, symptoms, transcript_text</code></td>
+      <td>Stores patient case history with DPDP 2023 compliance</td>
+    </tr>
+    <tr>
+      <td><code>appointments</code></td>
+      <td><code>id, case_id, doctor_id, slot_time, sla_minutes, status</code></td>
+      <td>Books guaranteed consultation slot</td>
+    </tr>
+    <tr>
+      <td><code>doctors</code></td>
+      <td><code>id, name, specialty_code, languages, is_available</code></td>
+      <td>Hospital roster of available physicians</td>
+    </tr>
+    <tr>
+      <td><code>hospitals</code></td>
+      <td><code>id, name, city, state, district</code></td>
+      <td>Participating teleconsultation centers (AIIMS, KEM, etc.)</td>
+    </tr>
+    <tr>
+      <td><code>urgency_sla_config</code></td>
+      <td><code>urgency (RED/YELLOW/GREEN), sla_minutes, emergency_callout</code></td>
+      <td>Configurable SLA times without changing code</td>
+    </tr>
+    <tr>
+      <td><code>audit_log</code></td>
+      <td><code>id, actor, action, ip_hash, timestamp</code></td>
+      <td>Audit trail with salted SHA-256 hashed IPs</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Transactional Doctor Slot Allocation Logic:</h3>
+<p>
+  To prevent two patients from getting the same doctor at the same minute, the database uses PostgreSQL row-level locking (<code>FOR UPDATE SKIP LOCKED</code>) or local memory collision checking in <code>storage.py</code>:
+</p>
+<pre><code># From storage.py - allocate_appointment():
+# 1. Match doctor by Specialty and Language
+# 2. Earliest slot = NOW() + (10 min for RED, 20 min for YELLOW)
+# 3. Collision loop:
+while any(s["doctor_id"] == doc["id"] and abs((s["slot_time"] - slot).total_seconds()) &lt; 600 for s in scheduled):
+    slot += timedelta(minutes=15) # shift forward if collision exists!</code></pre>
+
+<div class="page-break"></div>
+
+<h2>5. Frontend & Backend Blueprint</h2>
+
+<div class="grid-2">
+  <div class="card">
+    <div class="card-title">Frontend (webapp/static/)</div>
+    <ul>
+      <li><code>index.html</code>: Semantic, accessible layout.</li>
+      <li><code>style.css</code>: Custom design tokens (no generic AI blue/purple gradients).</li>
+      <li><code>audio.js</code>: Web Audio API ribbon waveform visualizer + 16kHz WAV recorder.</li>
+      <li><code>ui.js</code>: Doctor cards, countdown timer ring, 5-stage pipeline animation.</li>
+      <li><code>i18n.js</code>: Instant English ↔ Hindi localization without page reload.</li>
+      <li><code>dashboard.js</code>: Hospital staff live queue sorted by urgency.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="card-title">Backend (webapp/app.py)</div>
+    <ul>
+      <li><strong>Flask Framework:</strong> Light, ultra-fast Python web server.</li>
+      <li><strong>Security Headers:</strong> CSP, X-Frame-Options (SAMEORIGIN), nosniff.</li>
+      <li><strong>Rate Limiter:</strong> 60 requests/minute per hashed client IP to prevent abuse.</li>
+      <li><strong>REST API:</strong> Serves <code>/api/triage/text</code>, <code>/api/triage/audio</code>, <code>/api/health</code>, <code>/api/cases</code>, <code>/api/history</code>.</li>
+      <li><strong>Storage Controller:</strong> Writes to Supabase with fallback to local JSON in <code>output/</code>.</li>
+    </ul>
+  </div>
+</div>
+
+<h2>6. Important Codes Cheat Sheet (Line-by-Line Highlights)</h2>
+
+<h3>A. How Emergency Red Flags Trigger in <code>stage4_decision.py</code>:</h3>
+<pre><code># If any red flag symptom matches, urgency elevates immediately:
+for rule_name, rule in kb.get("red_flags", {}).items():
+    triggers = rule.get("symptoms_en", []) + rule.get("symptoms_hi", [])
+    if any(_matches(query, trigger) for query in queries):
+        urgency = "EMERGENCY"       # Sets RED state
+        specialty = rule["specialty"] # e.g. "Cardiology"
+        confidence = min(1.0, confidence + 0.10) # Emergency boost</code></pre>
+
+<h3>B. How the Web API Handles Text Triage in <code>webapp/app.py</code>:</h3>
+<pre><code>@app.route("/api/triage/text", methods=["POST"])
+def triage_text():
+    data = request.get_json() or {}
+    transcript = data.get("transcript", "").strip()
+    result = run_pipeline(PatientInput(raw_transcript=transcript, language_hint=data.get("language", "hi")))
+    resp = result_to_response(result)
+    resp = storage.save_result(resp, client_ip=request.remote_addr) # Assigns appointment & saves
+    return jsonify(resp)</code></pre>
+
+<h2>7. Key Terminal Commands</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Goal</th>
+      <th>Terminal Command</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Start local server</strong></td>
+      <td><code>cd D:\voicetriage; python run.py</code></td>
+    </tr>
+    <tr>
+      <td><strong>Open on mobile phone (over Wi-Fi/Internet)</strong></td>
+      <td><code>python run.py --share</code> (Generates public HTTPS tunnel)</td>
+    </tr>
+    <tr>
+      <td><strong>Run full automated test suite</strong></td>
+      <td><code>python -B tests/test_production.py</code></td>
+    </tr>
+    <tr>
+      <td><strong>Run terminal demo case</strong></td>
+      <td><code>python -B main.py --case CASE_HI_001</code></td>
+    </tr>
+    <tr>
+      <td><strong>Production WSGI launch</strong></td>
+      <td><code>gunicorn wsgi:app --workers 2 --bind 0.0.0.0:5000</code></td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>

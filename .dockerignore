@@ -1,0 +1,41 @@
+# Version control
+.git
+.gitignore
+
+# Python cache & virtual environments
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Application runtime outputs & logs
+*.log
+voicetriage.log
+output/*.json
+!output/.gitkeep
+audio/*.wav
+audio/*.webm
+audio/*.mp3
+!audio/.gitkeep
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+tests/__pycache__/
+
+# IDEs & OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Documentation & notes
+*.md
+!README.md
+CHANGES.md
+PROJECT_STRUCTURE.txt

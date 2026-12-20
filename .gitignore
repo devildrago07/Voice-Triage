@@ -1,0 +1,27 @@
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Runtime logs & generated local triage outputs/audio
+*.log
+voicetriage.log
+output/*.json
+!output/.gitkeep
+audio/*.wav
+audio/*.mp3
+audio/*.webm
+!audio/.gitkeep
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
