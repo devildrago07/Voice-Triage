@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "case_id": "WEB_1A22B422677",
+  "timestamp": "2026-11-30T12:31:25",
+  "total_time_seconds": 0.13,
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Neurology",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: weakness, facial drooping, arm weakness, speech difficulty. Severity: mild. Red flags: neurological_emergency. Multi-symptom rules: Stroke FAST. Classified EMERGENCY -- Neurology required immediately.",
+  "transcript": "Sudden facial droop, right arm weakness, slurred speech 15 minutes ago",
+  "detected_language": "Hindi",
+  "symptoms": [
+    "weakness",
+    "facial drooping",
+    "arm weakness",
+    "speech difficulty"
+  ],
+  "duration": "unknown",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "red_flags_triggered": [
+    "neurological_emergency [triggered: weakness, facial drooping]"
+  ],
+  "composite_rules": [
+    "Stroke FAST"
+  ],
+  "rule_ids_matched": [
+    "RF-NEUROLOGICAL_EMERGENCY",
+    "P-NEURO-01",
+    "CR-02"
+  ],
+  "rag_rules_count": 2,
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback",
+  "stt_time": 0.008,
+  "llm_time": 0.014,
+  "decision_time": 0.003,
+  "appointment": {
+    "appointment_id": "APT_F0983549",
+    "doctor_id": "d0000000-0000-0000-0000-000000000003",
+    "doctor_name": "Dr. Ananya Roy",
+    "specialty": "Neurology",
+    "hospital_name": "KEM Hospital Mumbai",
+    "slot_time": "2026-11-30T07:11:25.417153+00:00",
+    "sla_minutes": 30,
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  },
+  "case_ref": "WEB_1A22B422677",
+  "consent_given": true
+}

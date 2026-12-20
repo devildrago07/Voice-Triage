@@ -1,0 +1,37 @@
+{
+  "case_id": "WEB_1A25A6B7B40",
+  "timestamp": "2026-12-09T16:18:43",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 0.097,
+  "transcript": "Severe crushing chest pain radiating to left arm with profuse sweating since 2 hours",
+  "detected_language": "Hindi",
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Cardiology",
+  "symptoms": [
+    "chest pain",
+    "left arm pain",
+    "sweating"
+  ],
+  "duration": "2 hours",
+  "severity": "severe",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: chest pain, left arm pain, sweating. Duration: 2 hours. Severity: severe. Red flags: cardiac_emergency. Multi-symptom rules: Cardiac Cluster. Classified EMERGENCY -- Cardiology required immediately.",
+  "red_flags_triggered": [
+    "cardiac_emergency [triggered: chest pain, sweating]"
+  ],
+  "rule_ids_matched": [
+    "RF-CARDIAC_EMERGENCY",
+    "P-CARD-01",
+    "CR-01"
+  ],
+  "rag_rules_retrieved": [
+    "RF-CARDIAC_EMERGENCY",
+    "P-CARD-01"
+  ],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}

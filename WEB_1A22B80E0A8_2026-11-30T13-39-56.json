@@ -1,0 +1,48 @@
+{
+  "case_id": "WEB_1A22B80E0A8",
+  "timestamp": "2026-11-30T13:39:56",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 0.04,
+  "transcript": "I am having chest pain breathlessness and some major issues about headache since two hours",
+  "detected_language": "English",
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Cardiology",
+  "symptoms": [
+    "chest pain",
+    "breathlessness",
+    "headache"
+  ],
+  "duration": "2 hours",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "male",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: chest pain, breathlessness, headache. Duration: 2 hours. Severity: mild. Red flags: cardiac_emergency, neurological_emergency. Multi-symptom rules: Cardiac Cluster. Classified EMERGENCY -- Cardiology required immediately.",
+  "red_flags_triggered": [
+    "cardiac_emergency [triggered: chest pain, breathlessness]",
+    "neurological_emergency [triggered: headache]",
+    "obstetric_emergency [triggered: headache]",
+    "urgent_fever [triggered: headache]"
+  ],
+  "rule_ids_matched": [
+    "P-CARD-01",
+    "RF-CARDIAC_EMERGENCY",
+    "RF-NEUROLOGICAL_EMERGENCY",
+    "P-RESP-01",
+    "RF-URGENT_FEVER",
+    "CR-01",
+    "RF-OBSTETRIC_EMERGENCY"
+  ],
+  "rag_rules_retrieved": [
+    "RF-CARDIAC_EMERGENCY",
+    "RF-NEUROLOGICAL_EMERGENCY",
+    "RF-OBSTETRIC_EMERGENCY",
+    "RF-URGENT_FEVER",
+    "P-CARD-01",
+    "P-RESP-01"
+  ],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}

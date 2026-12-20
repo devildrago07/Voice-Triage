@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "case_id": "WEB_1A28E37911A",
+  "timestamp": "2026-12-19T17:42:16",
+  "total_time_seconds": 0.008,
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Neurology",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: weakness, facial drooping, arm weakness, speech difficulty. Severity: mild. Red flags: neurological_emergency. Multi-symptom rules: Stroke FAST. Classified EMERGENCY -- Neurology required immediately.",
+  "transcript": "Sudden facial droop, right arm weakness, slurred speech 15 minutes ago",
+  "detected_language": "English",
+  "symptoms": [
+    "weakness",
+    "facial drooping",
+    "arm weakness",
+    "speech difficulty"
+  ],
+  "duration": "unknown",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "red_flags_triggered": [
+    "neurological_emergency [triggered: weakness, facial drooping]"
+  ],
+  "composite_rules": [
+    "Stroke FAST"
+  ],
+  "rule_ids_matched": [
+    "CR-02",
+    "RF-NEUROLOGICAL_EMERGENCY",
+    "P-NEURO-01"
+  ],
+  "rag_rules_count": 2,
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback",
+  "stt_time": 0.001,
+  "llm_time": 0.002,
+  "decision_time": 0.002,
+  "case_ref": "WEB_1A28E37911A",
+  "consent_given": true,
+  "appointment": {
+    "doctor_id": "d0000000-0000-0000-0000-000000000003",
+    "slot_time": "2026-12-19T12:42:17.774077+00:00",
+    "specialty": "Neurology",
+    "doctor_name": "Dr. Ananya Roy",
+    "sla_minutes": 30,
+    "hospital_name": "King Edward Memorial Hospital (KEM)",
+    "appointment_id": "e86ffd1c-df97-4d07-a23c-cd65f1c848ad",
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  }
+}

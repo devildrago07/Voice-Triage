@@ -1,0 +1,38 @@
+{
+  "case_id": "WEB_1A28E37911A",
+  "timestamp": "2026-12-19T17:42:16",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 0.008,
+  "transcript": "Sudden facial droop, right arm weakness, slurred speech 15 minutes ago",
+  "detected_language": "English",
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Neurology",
+  "symptoms": [
+    "weakness",
+    "facial drooping",
+    "arm weakness",
+    "speech difficulty"
+  ],
+  "duration": "unknown",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: weakness, facial drooping, arm weakness, speech difficulty. Severity: mild. Red flags: neurological_emergency. Multi-symptom rules: Stroke FAST. Classified EMERGENCY -- Neurology required immediately.",
+  "red_flags_triggered": [
+    "neurological_emergency [triggered: weakness, facial drooping]"
+  ],
+  "rule_ids_matched": [
+    "CR-02",
+    "RF-NEUROLOGICAL_EMERGENCY",
+    "P-NEURO-01"
+  ],
+  "rag_rules_retrieved": [
+    "RF-NEUROLOGICAL_EMERGENCY",
+    "P-NEURO-01"
+  ],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}

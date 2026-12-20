@@ -1,0 +1,64 @@
+{
+  "success": true,
+  "case_id": "WEB_1A22B4234C5",
+  "timestamp": "2026-11-30T12:31:28",
+  "total_time_seconds": 0.013,
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Cardiology",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: sweating, cough, bleeding, weight loss, night sweats. Duration: 3 weeks. Severity: mild. Red flags: cardiac_emergency, bleeding_emergency. Multi-symptom rules: TB Suspicion. Classified EMERGENCY -- Cardiology required immediately.",
+  "transcript": "Chronic cough for 3 weeks with blood in sputum, night sweats and weight loss",
+  "detected_language": "Hindi",
+  "symptoms": [
+    "sweating",
+    "cough",
+    "bleeding",
+    "weight loss",
+    "night sweats"
+  ],
+  "duration": "3 weeks",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "red_flags_triggered": [
+    "cardiac_emergency [triggered: sweating]",
+    "bleeding_emergency [triggered: cough, bleeding]",
+    "trauma_emergency [triggered: bleeding]",
+    "obstetric_emergency [triggered: bleeding]",
+    "urgent_fever [triggered: bleeding]"
+  ],
+  "composite_rules": [
+    "TB Suspicion"
+  ],
+  "rule_ids_matched": [
+    "P-CARD-01",
+    "CR-05",
+    "RF-CARDIAC_EMERGENCY",
+    "RF-OBSTETRIC_EMERGENCY",
+    "RF-TRAUMA_EMERGENCY",
+    "RF-BLEEDING_EMERGENCY",
+    "RF-URGENT_FEVER"
+  ],
+  "rag_rules_count": 6,
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback",
+  "stt_time": 0.001,
+  "llm_time": 0.003,
+  "decision_time": 0.002,
+  "appointment": {
+    "appointment_id": "APT_2F4BD552",
+    "doctor_id": "d0000000-0000-0000-0000-000000000001",
+    "doctor_name": "Dr. Rajesh Sharma",
+    "specialty": "Cardiology",
+    "hospital_name": "AIIMS New Delhi",
+    "slot_time": "2026-11-30T07:11:28.955246+00:00",
+    "sla_minutes": 30,
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  },
+  "case_ref": "WEB_1A22B4234C5",
+  "consent_given": true
+}

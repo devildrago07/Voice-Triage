@@ -1,0 +1,27 @@
+{
+  "case_id": "WEB_1A28E46C8B8",
+  "timestamp": "2026-12-19T17:58:53",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 0.004,
+  "transcript": "Mild runny nose and sore throat for 2 days without high fever a common cold with",
+  "detected_language": "English",
+  "urgency_level": "ROUTINE",
+  "urgency_color": "GREEN",
+  "suggested_specialty": "GeneralMedicine",
+  "symptoms": [
+    "cold",
+    "sore throat"
+  ],
+  "duration": "2 days",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "confidence_score": 0.65,
+  "explanation": "Patient described: cold, sore throat. Duration: 2 days. Severity: mild. Classified ROUTINE -- GeneralMedicine standard queue.",
+  "red_flags_triggered": [],
+  "rule_ids_matched": [],
+  "rag_rules_retrieved": [],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "WEB_1A22B81655E",
+  "timestamp": "2026-11-30T13:40:30",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 0.134,
+  "transcript": "chest pain Businessman and some major issues about headache since 2 hours",
+  "detected_language": "English",
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Cardiology",
+  "symptoms": [
+    "chest pain",
+    "headache"
+  ],
+  "duration": "2 hours",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "male",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: chest pain, headache. Duration: 2 hours. Severity: mild. Red flags: cardiac_emergency, neurological_emergency. Classified EMERGENCY -- Cardiology required immediately.",
+  "red_flags_triggered": [
+    "cardiac_emergency [triggered: chest pain]",
+    "neurological_emergency [triggered: headache]",
+    "obstetric_emergency [triggered: headache]",
+    "urgent_fever [triggered: headache]"
+  ],
+  "rule_ids_matched": [
+    "P-CARD-01",
+    "RF-CARDIAC_EMERGENCY",
+    "RF-NEUROLOGICAL_EMERGENCY",
+    "RF-URGENT_FEVER",
+    "RF-OBSTETRIC_EMERGENCY"
+  ],
+  "rag_rules_retrieved": [
+    "RF-CARDIAC_EMERGENCY",
+    "RF-NEUROLOGICAL_EMERGENCY",
+    "RF-OBSTETRIC_EMERGENCY",
+    "RF-URGENT_FEVER",
+    "P-CARD-01"
+  ],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}
