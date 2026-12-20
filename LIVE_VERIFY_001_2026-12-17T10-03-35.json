@@ -1,0 +1,36 @@
+{
+  "case_id": "LIVE_VERIFY_001",
+  "timestamp": "2026-12-17T10:03:35",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 0.175,
+  "transcript": "Severe chest pain and sweating for 1 hour",
+  "detected_language": "English",
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Cardiology",
+  "symptoms": [
+    "chest pain",
+    "sweating"
+  ],
+  "duration": "unknown",
+  "severity": "severe",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "confidence_score": 0.9099999999999999,
+  "explanation": "Patient described: chest pain, sweating. Severity: severe. Red flags: cardiac_emergency. Multi-symptom rules: Cardiac Cluster. Classified EMERGENCY -- Cardiology required immediately.",
+  "red_flags_triggered": [
+    "cardiac_emergency [triggered: chest pain, sweating]"
+  ],
+  "rule_ids_matched": [
+    "RF-CARDIAC_EMERGENCY",
+    "P-CARD-01",
+    "CR-01"
+  ],
+  "rag_rules_retrieved": [
+    "RF-CARDIAC_EMERGENCY",
+    "P-CARD-01"
+  ],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}

@@ -1,0 +1,54 @@
+{
+  "success": true,
+  "case_id": "API_49C4EB31",
+  "timestamp": "2026-11-30T11:17:36",
+  "total_time_seconds": 0.026,
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Cardiology",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: chest pain, left arm pain, sweating. Severity: mild. Red flags: cardiac_emergency. Multi-symptom rules: Cardiac Cluster. Classified EMERGENCY -- Cardiology required immediately.",
+  "transcript": "I have chest pain radiating to left arm with sweating",
+  "detected_language": "English",
+  "symptoms": [
+    "chest pain",
+    "left arm pain",
+    "sweating"
+  ],
+  "duration": "unknown",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "red_flags_triggered": [
+    "cardiac_emergency [triggered: chest pain, sweating]"
+  ],
+  "composite_rules": [
+    "Cardiac Cluster"
+  ],
+  "rule_ids_matched": [
+    "P-CARD-01",
+    "RF-CARDIAC_EMERGENCY",
+    "CR-01"
+  ],
+  "rag_rules_count": 2,
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback",
+  "stt_time": 0.0,
+  "llm_time": 0.001,
+  "decision_time": 0.001,
+  "appointment": {
+    "appointment_id": "APT_6D29E6BF",
+    "doctor_id": "d0000000-0000-0000-0000-000000000001",
+    "doctor_name": "Dr. Rajesh Sharma",
+    "specialty": "Cardiology",
+    "hospital_name": "AIIMS New Delhi",
+    "slot_time": "2026-11-30T05:57:36.290509+00:00",
+    "sla_minutes": 30,
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  },
+  "case_ref": "API_49C4EB31",
+  "consent_given": true
+}

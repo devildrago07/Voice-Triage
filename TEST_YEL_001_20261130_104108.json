@@ -1,0 +1,22 @@
+{
+  "case_id": "TEST_YEL_001",
+  "urgency_level": "URGENT",
+  "suggested_specialty": "Pulmonology",
+  "confidence_score": 0.85,
+  "transcript": "Khaasi aur saans lene mein takleef",
+  "detected_language": "hi",
+  "appointment": {
+    "appointment_id": "APT_CEDBD997",
+    "doctor_id": "d0000000-0000-0000-0000-000000000002",
+    "doctor_name": "Dr. Priya Deshmukh",
+    "specialty": "Pulmonology",
+    "hospital_name": "AIIMS New Delhi",
+    "slot_time": "2026-11-30T05:31:08.972248+00:00",
+    "sla_minutes": 60,
+    "status": "scheduled",
+    "urgency": "YELLOW",
+    "emergency_callout": false
+  },
+  "case_ref": "TEST_YEL_001",
+  "consent_given": true
+}

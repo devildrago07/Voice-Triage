@@ -1,0 +1,54 @@
+{
+  "success": true,
+  "case_id": "API_CB60B244",
+  "timestamp": "2026-11-30T02:09:34",
+  "total_time_seconds": 0.014,
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Cardiology",
+  "confidence_score": 0.9099999999999999,
+  "explanation": "Patient described: chest pain, breathlessness. Severity: severe. Red flags: cardiac_emergency. Multi-symptom rules: Cardiac Cluster. Classified EMERGENCY -- Cardiology required immediately.",
+  "transcript": "I have severe chest pain and breathlessness for 1 hour",
+  "detected_language": "English",
+  "symptoms": [
+    "chest pain",
+    "breathlessness"
+  ],
+  "duration": "unknown",
+  "severity": "severe",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "red_flags_triggered": [
+    "cardiac_emergency [triggered: chest pain, breathlessness]"
+  ],
+  "composite_rules": [
+    "Cardiac Cluster"
+  ],
+  "rule_ids_matched": [
+    "P-CARD-01",
+    "CR-01",
+    "RF-CARDIAC_EMERGENCY",
+    "P-RESP-01"
+  ],
+  "rag_rules_count": 3,
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback",
+  "stt_time": 0.001,
+  "llm_time": 0.002,
+  "decision_time": 0.001,
+  "appointment": {
+    "appointment_id": "APT_EB4E2DB4",
+    "doctor_id": "d0000000-0000-0000-0000-000000000001",
+    "doctor_name": "Dr. Rajesh Sharma",
+    "specialty": "Cardiology",
+    "hospital_name": "AIIMS New Delhi",
+    "slot_time": "2026-11-29T20:49:34.148027+00:00",
+    "sla_minutes": 30,
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  },
+  "case_ref": "API_CB60B244",
+  "consent_given": true
+}

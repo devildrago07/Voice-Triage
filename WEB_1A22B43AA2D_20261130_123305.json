@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "case_id": "WEB_1A22B43AA2D",
+  "timestamp": "2026-11-30T12:33:04",
+  "total_time_seconds": 0.402,
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Neurology",
+  "confidence_score": 0.98,
+  "explanation": "Patient described: headache. Duration: 2 hours. Severity: mild. Red flags: neurological_emergency, obstetric_emergency. Classified EMERGENCY -- Neurology required immediately.",
+  "transcript": "I am having a minor get it headache issue since towards since two hours",
+  "detected_language": "English",
+  "symptoms": [
+    "headache"
+  ],
+  "duration": "2 hours",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "male",
+  "red_flags_triggered": [
+    "neurological_emergency [triggered: headache]",
+    "obstetric_emergency [triggered: headache]",
+    "urgent_fever [triggered: headache]"
+  ],
+  "composite_rules": [],
+  "rule_ids_matched": [
+    "RF-OBSTETRIC_EMERGENCY",
+    "RF-NEUROLOGICAL_EMERGENCY",
+    "RF-URGENT_FEVER"
+  ],
+  "rag_rules_count": 3,
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback",
+  "stt_time": 0.094,
+  "llm_time": 0.086,
+  "decision_time": 0.088,
+  "appointment": {
+    "appointment_id": "APT_9E62CC07",
+    "doctor_id": "d0000000-0000-0000-0000-000000000003",
+    "doctor_name": "Dr. Ananya Roy",
+    "specialty": "Neurology",
+    "hospital_name": "KEM Hospital Mumbai",
+    "slot_time": "2026-11-30T07:28:05.429360+00:00",
+    "sla_minutes": 30,
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  },
+  "case_ref": "WEB_1A22B43AA2D",
+  "consent_given": true
+}

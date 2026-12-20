@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "case_id": "API_7CDDEEA0",
+  "timestamp": "2026-12-17T10:16:43",
+  "total_time_seconds": 0.148,
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Cardiology",
+  "confidence_score": 0.9099999999999999,
+  "explanation": "Patient described: chest pain, sweating. Severity: severe. Red flags: cardiac_emergency. Multi-symptom rules: Cardiac Cluster. Classified EMERGENCY -- Cardiology required immediately.",
+  "transcript": "Severe chest pain and sweating",
+  "detected_language": "Hindi",
+  "symptoms": [
+    "chest pain",
+    "sweating"
+  ],
+  "duration": "unknown",
+  "severity": "severe",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "red_flags_triggered": [
+    "cardiac_emergency [triggered: chest pain, sweating]"
+  ],
+  "composite_rules": [
+    "Cardiac Cluster"
+  ],
+  "rule_ids_matched": [
+    "CR-01",
+    "P-CARD-01",
+    "RF-CARDIAC_EMERGENCY"
+  ],
+  "rag_rules_count": 2,
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback",
+  "stt_time": 0.001,
+  "llm_time": 0.002,
+  "decision_time": 0.001,
+  "case_ref": "API_7CDDEEA0",
+  "consent_given": true,
+  "appointment": {
+    "doctor_id": "d0000000-0000-0000-0000-000000000001",
+    "slot_time": "2026-12-17T05:01:46.55193+00:00",
+    "specialty": "Cardiology",
+    "doctor_name": "Dr. Rajesh Sharma",
+    "sla_minutes": 30,
+    "hospital_name": "All India Institute of Medical Sciences (AIIMS)",
+    "appointment_id": "1573ef7f-cf82-45bc-b624-39e92fbe606e",
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  }
+}

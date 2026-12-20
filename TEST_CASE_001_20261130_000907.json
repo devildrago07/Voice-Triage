@@ -1,0 +1,26 @@
+{
+  "case_id": "TEST_CASE_001",
+  "urgency_level": "EMERGENCY",
+  "suggested_specialty": "Cardiology",
+  "confidence_score": 0.95,
+  "transcript": "Mujhe seene mein dard ho raha hai",
+  "symptoms": [
+    "Chest Pain",
+    "Sweating"
+  ],
+  "explanation": "Severe chest pain radiating to left arm is indicative of acute coronary syndrome.",
+  "appointment": {
+    "appointment_id": "APT_2076CD36",
+    "doctor_id": "d0000000-0000-0000-0000-000000000001",
+    "doctor_name": "Dr. Rajesh Sharma",
+    "specialty": "Cardiology",
+    "hospital_name": "AIIMS New Delhi",
+    "slot_time": "2026-11-29T18:49:07.365607+00:00",
+    "sla_minutes": 30,
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  },
+  "case_ref": "TEST_CASE_001",
+  "consent_given": true
+}

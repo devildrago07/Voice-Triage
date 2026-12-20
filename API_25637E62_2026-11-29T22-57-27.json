@@ -1,0 +1,48 @@
+{
+  "case_id": "API_25637E62",
+  "timestamp": "2026-11-29T22:57:27",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 0.002,
+  "transcript": "Chronic cough for three weeks with blood in sputum and weight loss",
+  "detected_language": "English",
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Emergency",
+  "symptoms": [
+    "cough",
+    "bleeding",
+    "weight loss"
+  ],
+  "duration": "3 weeks",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: cough, bleeding, weight loss. Duration: 3 weeks. Severity: mild. Red flags: bleeding_emergency, trauma_emergency. Multi-symptom rules: TB Suspicion. Classified EMERGENCY -- Emergency required immediately.",
+  "red_flags_triggered": [
+    "bleeding_emergency [triggered: cough, bleeding]",
+    "trauma_emergency [triggered: bleeding]",
+    "obstetric_emergency [triggered: bleeding]",
+    "urgent_fever [triggered: bleeding]"
+  ],
+  "rule_ids_matched": [
+    "RF-TRAUMA_EMERGENCY",
+    "CR-05",
+    "P-INF-01",
+    "RF-BLEEDING_EMERGENCY",
+    "P-OBS-01",
+    "RF-OBSTETRIC_EMERGENCY",
+    "RF-URGENT_FEVER"
+  ],
+  "rag_rules_retrieved": [
+    "RF-BLEEDING_EMERGENCY",
+    "RF-TRAUMA_EMERGENCY",
+    "RF-OBSTETRIC_EMERGENCY",
+    "RF-URGENT_FEVER",
+    "P-OBS-01",
+    "P-INF-01"
+  ],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}

@@ -1,0 +1,38 @@
+{
+  "case_id": "VOICE_1A1FF355120",
+  "timestamp": "2026-11-21T23:14:06",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 12.736,
+  "transcript": "I am having chest pain and breathlessness since 2 hours",
+  "detected_language": "English",
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Cardiology",
+  "symptoms": [
+    "chest pain",
+    "breathlessness"
+  ],
+  "duration": "2 hours",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "confidence_score": 0.9099999999999999,
+  "explanation": "Patient described: chest pain, breathlessness. Duration: 2 hours. Severity: mild. Red flags: cardiac_emergency. Multi-symptom rules: Cardiac Cluster. Classified EMERGENCY -- Cardiology required immediately.",
+  "red_flags_triggered": [
+    "cardiac_emergency [triggered: chest pain, breathlessness]"
+  ],
+  "rule_ids_matched": [
+    "P-CARD-01",
+    "P-RESP-01",
+    "RF-CARDIAC_EMERGENCY",
+    "CR-01"
+  ],
+  "rag_rules_retrieved": [
+    "RF-CARDIAC_EMERGENCY",
+    "P-CARD-01",
+    "P-RESP-01"
+  ],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}

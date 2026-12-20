@@ -1,0 +1,22 @@
+{
+  "case_id": "TEST_RED_002",
+  "urgency_level": "EMERGENCY",
+  "suggested_specialty": "Cardiology",
+  "confidence_score": 0.95,
+  "transcript": "Chest pressure and pain again",
+  "detected_language": "en",
+  "appointment": {
+    "appointment_id": "APT_9972D7A4",
+    "doctor_id": "d0000000-0000-0000-0000-000000000001",
+    "doctor_name": "Dr. Rajesh Sharma",
+    "specialty": "Cardiology",
+    "hospital_name": "AIIMS New Delhi",
+    "slot_time": "2026-11-30T05:36:08.973556+00:00",
+    "sla_minutes": 30,
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  },
+  "case_ref": "TEST_RED_002",
+  "consent_given": true
+}

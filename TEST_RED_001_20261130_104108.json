@@ -1,0 +1,22 @@
+{
+  "case_id": "TEST_RED_001",
+  "urgency_level": "EMERGENCY",
+  "suggested_specialty": "Cardiology",
+  "confidence_score": 0.95,
+  "transcript": "Seene mein tez dard ho raha hai",
+  "detected_language": "hi",
+  "appointment": {
+    "appointment_id": "APT_2AB6D250",
+    "doctor_id": "d0000000-0000-0000-0000-000000000001",
+    "doctor_name": "Dr. Rajesh Sharma",
+    "specialty": "Cardiology",
+    "hospital_name": "AIIMS New Delhi",
+    "slot_time": "2026-11-30T05:21:08.926472+00:00",
+    "sla_minutes": 30,
+    "status": "scheduled",
+    "urgency": "RED",
+    "emergency_callout": true
+  },
+  "case_ref": "TEST_RED_001",
+  "consent_given": true
+}

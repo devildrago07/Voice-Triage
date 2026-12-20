@@ -1,0 +1,27 @@
+{
+  "case_id": "API_3946C0D5",
+  "timestamp": "2026-11-29T22:58:19",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 0.002,
+  "transcript": "Mild runny nose, sneezing, and slight sore throat for two days without high fever",
+  "detected_language": "English",
+  "urgency_level": "ROUTINE",
+  "urgency_color": "GREEN",
+  "suggested_specialty": "GeneralMedicine",
+  "symptoms": [
+    "cold",
+    "sore throat"
+  ],
+  "duration": "2 days",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "confidence_score": 0.65,
+  "explanation": "Patient described: cold, sore throat. Duration: 2 days. Severity: mild. Classified ROUTINE -- GeneralMedicine standard queue.",
+  "red_flags_triggered": [],
+  "rule_ids_matched": [],
+  "rag_rules_retrieved": [],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}

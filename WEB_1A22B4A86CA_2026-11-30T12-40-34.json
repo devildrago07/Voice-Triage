@@ -1,0 +1,45 @@
+{
+  "case_id": "WEB_1A22B4A86CA",
+  "timestamp": "2026-11-30T12:40:34",
+  "pipeline_version": "1.0.0",
+  "total_time_seconds": 0.012,
+  "transcript": "I am having minor cold and fever",
+  "detected_language": "English",
+  "urgency_level": "EMERGENCY",
+  "urgency_color": "RED",
+  "suggested_specialty": "Pediatrics",
+  "symptoms": [
+    "fever",
+    "cold"
+  ],
+  "duration": "unknown",
+  "severity": "mild",
+  "existing_diseases": [],
+  "age": null,
+  "gender": "unknown",
+  "confidence_score": 0.99,
+  "explanation": "Patient described: fever, cold. Severity: mild. Red flags: pediatric_emergency, urgent_fever. Classified EMERGENCY -- Pediatrics required immediately.",
+  "red_flags_triggered": [
+    "pediatric_emergency [triggered: fever]",
+    "urgent_fever [triggered: fever]",
+    "severe_pain [triggered: fever]"
+  ],
+  "rule_ids_matched": [
+    "RF-SEVERE_PAIN",
+    "P-PED-01",
+    "P-FEVER-01",
+    "RF-PEDIATRIC_EMERGENCY",
+    "P-INF-01",
+    "RF-URGENT_FEVER"
+  ],
+  "rag_rules_retrieved": [
+    "RF-PEDIATRIC_EMERGENCY",
+    "RF-URGENT_FEVER",
+    "RF-SEVERE_PAIN",
+    "P-FEVER-01",
+    "P-PED-01",
+    "P-INF-01"
+  ],
+  "stt_model": "bypass",
+  "llm_model": "keyword_fallback"
+}
